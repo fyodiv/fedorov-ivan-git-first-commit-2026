@@ -1,0 +1,1 @@
+Ivan Fedorov - Git laboratory work 01. Repository initialization and first commit.
